@@ -1,26 +1,70 @@
 # CellRings
 
-**Count shortest-path rings in periodic materials.** Supply the bonds and the cell shift on each bond. Get a histogram per cell or an ordinary graph for an existing counter. In one silicon sample, changing how two copies of the cell connect took the false fifteen-bond ring count from **50 to zero**.
-
-## What's inside
-
-- The [C++17 counter](include/cellrings.hpp) and [Python interface](src/cellrings/__init__.py) track each atom’s cell. The [Python planner](src/cellrings/supercell.py) searches for the fewest copies that work for your chosen repeat shape. Both counting and planning cover 3–20 bonds.
-- The [silicon experiment](examples/frame2490.py) compares four counts on [one frame](examples/data/README.md). The [offline viewer](docs/atom732.html) traces all 79 apparent fifteen-bond rings.
-- The [Lean 4 proof](formal/README.md) establishes how many distinct cell addresses this bond graph needs. [Separate checks](tests/test_frame_rings.py) count the fifteen-bond rings.
-
-[Which check fits my problem?](APPLICATIONS.md) · [Integration guide](AGENTS.md)
+**CellRings is a Python and C++ library for counting rings of bonded atoms
+in periodic simulations of materials.** Give it a list of bonds and the
+box boundaries they cross. It returns a count for each ring size, or a
+finite graph you can pass to an existing ring counter.
 
 ## Why this exists
 
-Start at atom 732. Follow fifteen bonds and you reach another atom numbered 732, **27.46 Å from where you started**. In this sample of amorphous silicon, all 79 apparent fifteen-bond rings end in the wrong cell. Doubling the cell along *x* leaves 50 false rings per cell. **Changing how the same two copies connect removes all 79.**
+Two samples of silicon can have the same number of neighbours around
+each atom and still differ in how the atoms connect. One way to see the
+difference is to count how many loops close after five bonds, six bonds,
+and so on.
+
+A periodic simulation stores one box of atoms, called a *cell*, and repeats it in
+all directions. **Every copy uses the same atom numbers.** Follow fifteen
+bonds from atom 732 in [this silicon sample](examples/data/README.md) and
+you can reach another 732, a whole box away. A counter that sees only the
+numbers records a ring. The path actually ends **27.46 Å from its start**.
 
 ![Two walks from atom 732 via atom 166. The six-bond walk crosses a cell face twice and closes. The fifteen-bond walk reaches a different image of 732 along x.](docs/figures/paths.svg)
 
-## Which two copies work?
+On this graph, **all 79 apparent fifteen-bond rings disappear** once you
+track which cell each atom belongs to. The 1,916 shorter rings survive.
 
-Picture the cells as a three-dimensional chessboard. Label a cell 0 when `x + y + z` is even and 1 when it is odd. Crossing any one face switches the label. The short walk from 732 switches twice. The long walk switches once, between atoms 754 and 191.
+## What's inside
 
-Save [the viewer](docs/atom732.html) and open it locally. Try **Double x**, then **Parity**. Pick any path and follow the changes in its cell address.
+- A [C++17 counter](include/cellrings.hpp) with a [Python interface](src/cellrings/__init__.py)
+  counts shortest-path rings. A ring qualifies if no pair of its atoms
+  has a shorter route through the surrounding network.
+- A [Python planner](src/cellrings/supercell.py) finds the fewest copies
+  that prevent false returns for your bond limit and choice of repeat
+  shape. Both the planner and counter support 3 to 20 bonds.
+- The [silicon example](examples/frame2490.py) and [offline viewer](docs/atom732.html)
+  let you inspect the 79 paths. A [Lean 4 proof](formal/README.md) checks
+  the minimum number of copies for the encoded graph. [Separate tests](tests/test_frame_rings.py)
+  check the ring counts.
+
+[Which check fits my problem?](APPLICATIONS.md) · [Integration guide](AGENTS.md)
+
+## How many copies does a ring counter need?
+
+Suppose your counter accepts only pairs of atom numbers. You can keep
+using it if you give enough copies of each atom distinct numbers.
+
+CellRings finds every cell shift that could produce a false return
+within your bond limit. It tries repeats in order of increasing size
+until every such return lands on a different copy of the starting atom.
+
+On this 1,000-atom graph through fifteen bonds, the
+[automatic sizing formula from RingsStatisticsMatter 0.3.0](examples/data/README.md)
+calls for 64 copies. **Two suffice, so the graph you hand to your counter
+has 2,000 vertices instead of 64,000.** This compares graph sizes. The
+example uses the formula alone and runs no timing comparison.
+
+### Which two copies work?
+
+Doubling along *x* catches the 29 paths that end one cell away along *x*. The other 50 cross *y* or
+*z* and still look like rings.
+
+Picture a three-dimensional chessboard. Give each cell one bit, 0 when
+`x + y + z` is even and 1 when it is odd. Crossing any one face switches
+the bit. That separates the endpoints of all 79 paths. The six-bond loop
+in the figure switches twice and comes home.
+
+Save [the viewer](docs/atom732.html) and open it locally. Try **Double x**,
+then **Parity**. Pick any path and follow its cell address.
 
 ## Reproduce the silicon example
 
@@ -33,7 +77,16 @@ python -m pip install .
 python examples/frame2490.py
 ```
 
-Look for `First false rings at 15 bonds    x 29    y 35    z 15`. The [79 paths end one cell away along three axes](docs/figures/windings.svg). Doubling along *x* catches the first 29.
+Check these two lines in the output.
+
+```text
+First false rings at 15 bonds    x 29    y 35    z 15
+Copies    automatic 64    width 8    minimum 2
+```
+
+The first line groups [false returns by direction](docs/figures/windings.svg).
+The second compares the automatic formula, a bound from the width of
+the box, and the smallest repeat found from the actual bonds.
 
 ## Check your own graph
 
@@ -52,10 +105,19 @@ print(net.histogram(15)[15])             # 0 genuine fifteen-bond rings
 plan = net.supercell(15)
 print(plan.index, plan.sites)            # 2 copies, 2000 vertices
 pairs = plan.edges()                     # 4010 undirected pairs
-print(plan.with_kind("diagonal").index)  # 8 copies if axes repeat independently
+print(plan.with_kind("diagonal").index)  # Alternative size only, leaves plan unchanged
 ```
 
-Pass all `plan.sites` vertices and `pairs` to your counter. Check its raw counts against `plan.index * net.histogram(15)` in every bin. Divide by `plan.index` for counts per original cell. If you only need the [histogram](APPLICATIONS.md#check-a-ring-histogram), the direct count skips this export.
+The exported pairs describe the two-copy graph. If your counter needs
+independent repeats along each axis, set `plan = plan.with_kind("diagonal")`
+**before** calling `plan.edges()`. On this frame that gives eight copies
+and 8,000 vertices.
+
+Pass all `plan.sites` vertices and `pairs` from the same plan to your
+counter. Check its raw counts against `plan.index * net.histogram(15)`
+in every bin. Divide by `plan.index` for counts per original cell. If you
+only need the [histogram](APPLICATIONS.md#check-a-ring-histogram), the
+direct count skips this export.
 
 ## Results on frame 2490
 

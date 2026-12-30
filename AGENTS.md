@@ -1,6 +1,30 @@
 # Building and checking CellRings
 
-Use the full checkout and start in the repository root. [Choose a task](APPLICATIONS.md) and fix the undirected bond list, cell shifts, ring definition and maximum length before comparing two counters. For a histogram alone, use the periodic counter. Export a repeat only if another program needs a finite graph.
+A materials researcher may be deciding whether a change in ring counts
+reflects a different atomic structure. A lost cell shift can produce the
+same apparent change. Protect that comparison by keeping track of which
+copy of each atom a path visits, even if the downstream tool has no
+concept of a cell.
+
+## Choose the result the caller needs
+
+- **A histogram.** Use `net.histogram(m)` directly. Return counts per
+  original cell, the bond rule, ring definition and maximum length `m`.
+- **A graph for an existing counter.** [Export a repeat](#integrate-a-graph-counter).
+  Keep the caller’s shortest-path convention. Divide raw counts by the
+  number of copies and compare every bin with the direct result.
+- **An explanation for a suspicious ring.** Find the first return to the
+  same label in another cell with `net.first_winding(m)`. Give the path
+  and its displacement. Check the reported ring itself before attributing
+  an observed difference to that return.
+
+First confirm that the input retains cell shifts and both counters use
+the same bonds and ring definition. If the shifts were stripped from a
+periodic network, ask for the original bonds with shifts. Assuming zero
+would silently change the question. A minimum repeat for an existing
+graph says nothing about how large a sample a physical simulation needs.
+
+[Choose a task](APPLICATIONS.md) and start in the repository root of a full checkout.
 
 ## Python
 
