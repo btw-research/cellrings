@@ -10,6 +10,8 @@ concept of a cell.
 
 - **A histogram.** Use `net.histogram(m)` directly. Return counts per
   original cell, the bond rule, ring definition and maximum length `m`.
+  The [689-frame comparison](evidence/README.md) shows why changing `m`
+  requires a fresh check before you discard cell shifts.
 - **A graph for an existing counter.** [Export a repeat](#integrate-a-graph-counter).
   Keep the caller’s shortest-path convention. Divide raw counts by the
   number of copies and compare every bin with the direct result.

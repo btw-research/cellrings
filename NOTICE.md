@@ -22,6 +22,9 @@ Louise A. M. Rosset, David A. Drabold and Volker L. Deringer, [Research data for
 
 The repository includes one unmodified excerpt at `examples/data/2490.xyz`, licensed by its authors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected frame 2490, computed contacts, counts, shifts and witness walks, and projected paths for the figures and viewer. The proof generator derives a graph and integer heights from these coordinates. Credit the data authors, retain the source and license links and indicate changes. Extraction details and checksums are in `examples/data/README.md` in the repository.
 
+The [689-frame comparison](evidence/README.md) reports our counts calculated
+from the same source file. It includes no additional atomic coordinates.
+
 ## Prior work and dependencies
 
 - D. S. Franzblau, [Computation of ring statistics for network models of solids](https://doi.org/10.1103/PhysRevB.44.4925), describes the shortest-path ring definition. [xtalforge](https://jigonzalez930209.github.io/xtalforge/algorithms/rings) also implements periodic traversal with image labels.

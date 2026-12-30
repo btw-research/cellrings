@@ -12,9 +12,18 @@ each atom and still differ in how the atoms connect. One way to see the
 difference is to count how many loops close after five bonds, six bonds,
 and so on.
 
-A periodic simulation stores one box of atoms, called a *cell*, and repeats it in
-all directions. **Every copy uses the same atom numbers.** Follow fifteen
-bonds from atom 732 in [this silicon sample](examples/data/README.md) and
+A periodic simulation stores one box of atoms, called a *cell*, and repeats
+it in all directions. **Every copy uses the same atom numbers.** A path
+can reach the same number in another cell and look like a closed loop.
+
+**How often does that change the count?** We checked [689 silicon structures](https://zenodo.org/records/14203730)
+with 1,000 atoms each. Through 12 bonds, counting with and without cell
+addresses gave the same answer for every structure. Through 15 bonds,
+ignoring cell addresses changed the counts in **675 of 689**. These [measurements](evidence/README.md)
+use one collection and a 2.85 Å bond cutoff. [Check your own graph](docs/winding.md)
+whenever you extend the search.
+
+Follow fifteen bonds from atom 732 in [this silicon sample](examples/data/README.md) and
 you can reach another 732, a whole box away. A counter that sees only the
 numbers records a ring. The path actually ends **27.46 Å from its start**.
 
