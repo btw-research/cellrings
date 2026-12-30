@@ -1,0 +1,6 @@
+name = "cellrings"
+version = "0.1.0"
+defaultTargets = ["CellRings"]
+
+[[lean_lib]]
+name = "CellRings"

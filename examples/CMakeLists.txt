@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.18)
+project(cutoffs LANGUAGES CXX)
+find_package(cellrings CONFIG REQUIRED)
+add_executable(cutoffs cutoffs.cpp)
+target_link_libraries(cutoffs PRIVATE cellrings::cellrings)
+enable_testing()
+add_test(NAME intervals_and_images COMMAND cutoffs)

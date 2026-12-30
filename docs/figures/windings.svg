@@ -1,0 +1,1530 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960" role="img" aria-labelledby="title desc">
+<title id="title">Seventy-nine apparent rings in amorphous silicon</title>
+<desc id="desc">Each trace is one distinct fifteen-bond path in frame 2490. All connect a site to its own image one cell away. Each row reads left to right. The first trace follows atom 732 as in the manuscript.</desc>
+<rect width="960" height="960" fill="white"/>
+<g font-family="Arial, Helvetica, Liberation Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="8.0" y="34.0" font-size="32" text-anchor="start" font-weight="700" fill="#20191b">79 apparent rings in amorphous silicon</text>
+<text x="952.0" y="32.0" font-size="22" text-anchor="end" font-weight="700" fill="#78193e">CellRings</text>
+<text x="8.0" y="69.0" font-size="23" text-anchor="start" fill="#20191b">Each 15-bond path ends at its starting label, one cell away.</text>
+<text x="952.0" y="69.0" font-size="19" text-anchor="end" fill="#5d554d">Frame 2490  ·  2.85 Å cutoff</text>
+<polyline points="8.00,96.00 952.00,96.00" fill="none" stroke="#a69b87" stroke-width="1.5"/>
+<text x="8.0" y="124.0" font-size="22" text-anchor="start" font-weight="700" fill="#20191b">29 paths along x</text>
+<text x="952.0" y="124.0" font-size="19" text-anchor="end" fill="#5d554d">Cell shift (1, 0, 0)</text>
+<g><title>Path x1. 732 → 166 → 978 → 871 → 994 → 204 → 75 → 754 → 191 → 589 → 468 → 21 → 524 → 362 → 216 → 732</title>
+<polyline points="22.00,151.80 33.65,153.41 44.47,149.15 54.39,158.09 64.89,150.68 76.67,159.23 87.29,154.84 94.67,163.94 107.03,156.66 120.34,154.31 133.97,151.54 141.92,143.26 156.35,142.06 160.01,154.46 172.82,158.98 182.00,151.80" fill="none" stroke="#78193e" stroke-width="2.6"/>
+<circle cx="22.00" cy="151.80" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="33.65" cy="153.41" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="44.47" cy="149.15" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="54.39" cy="158.09" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="64.89" cy="150.68" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="76.67" cy="159.23" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="87.29" cy="154.84" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="94.67" cy="163.94" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="107.03" cy="156.66" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="120.34" cy="154.31" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="133.97" cy="151.54" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="141.92" cy="143.26" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="156.35" cy="142.06" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="160.01" cy="154.46" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="172.82" cy="158.98" r="2.65" fill="#78193e" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="151.80" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x2. 4 → 560 → 905 → 788 → 887 → 390 → 15 → 12 → 717 → 538 → 497 → 975 → 224 → 452 → 382 → 4</title>
+<polyline points="211.00,160.87 220.87,152.30 233.70,156.13 242.98,148.19 254.08,154.87 264.97,147.59 274.04,148.35 286.54,145.13 292.11,148.65 306.18,152.19 314.20,145.68 323.82,155.74 336.78,151.25 347.52,160.28 357.84,154.94 371.00,160.87" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="160.87" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="220.87" cy="152.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="233.70" cy="156.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="242.98" cy="148.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="254.08" cy="154.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="264.97" cy="147.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="274.04" cy="148.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="286.54" cy="145.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="292.11" cy="148.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="306.18" cy="152.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="314.20" cy="145.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="323.82" cy="155.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="336.78" cy="151.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="347.52" cy="160.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="357.84" cy="154.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="160.87" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x3. 4 → 560 → 905 → 788 → 887 → 390 → 15 → 12 → 870 → 891 → 497 → 975 → 224 → 452 → 382 → 4</title>
+<polyline points="400.00,162.69 409.87,154.12 422.70,157.96 431.98,150.01 443.08,156.69 453.97,149.41 463.04,150.17 475.54,146.96 483.73,147.84 495.64,143.31 503.20,147.50 512.82,157.56 525.78,153.07 536.52,162.10 546.84,156.77 560.00,162.69" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="162.69" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="409.87" cy="154.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="422.70" cy="157.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="431.98" cy="150.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="443.08" cy="156.69" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="453.97" cy="149.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="463.04" cy="150.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="475.54" cy="146.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="483.73" cy="147.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="495.64" cy="143.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="503.20" cy="147.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="512.82" cy="157.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="525.78" cy="153.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="536.52" cy="162.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="546.84" cy="156.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="162.69" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x4. 114 → 849 → 921 → 518 → 798 → 397 → 327 → 69 → 10 → 565 → 520 → 88 → 681 → 55 → 252 → 114</title>
+<polyline points="589.00,149.05 602.49,152.54 610.24,144.48 622.78,149.77 632.11,141.84 643.86,148.72 650.32,158.71 663.89,155.71 673.60,161.27 686.46,155.86 697.86,164.16 707.06,155.74 719.89,160.56 728.90,154.75 740.49,160.12 749.00,149.05" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="149.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="602.49" cy="152.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="610.24" cy="144.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="622.78" cy="149.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="632.11" cy="141.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="643.86" cy="148.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="650.32" cy="158.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="663.89" cy="155.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="673.60" cy="161.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="686.46" cy="155.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="697.86" cy="164.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="707.06" cy="155.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="719.89" cy="160.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="728.90" cy="154.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="740.49" cy="160.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="149.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x5. 287 → 352 → 440 → 958 → 928 → 684 → 386 → 127 → 379 → 195 → 312 → 618 → 478 → 281 → 73 → 287</title>
+<polyline points="778.00,163.50 788.07,159.28 799.78,162.94 810.51,159.96 820.15,150.74 832.92,153.82 843.29,146.25 856.34,151.16 863.37,140.01 877.21,139.80 884.68,146.81 895.97,146.94 905.59,156.04 913.42,166.20 926.34,165.06 938.00,163.50" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="163.50" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="788.07" cy="159.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="799.78" cy="162.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.51" cy="159.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="820.15" cy="150.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="832.92" cy="153.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="843.29" cy="146.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="856.34" cy="151.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="863.37" cy="140.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="877.21" cy="139.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="884.68" cy="146.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="895.97" cy="146.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="905.59" cy="156.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="913.42" cy="166.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.34" cy="165.06" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="163.50" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x6. 333 → 424 → 758 → 850 → 146 → 778 → 274 → 119 → 298 → 628 → 969 → 987 → 241 → 8 → 494 → 333</title>
+<polyline points="22.00,198.43 28.75,187.34 40.41,184.43 52.70,181.32 62.45,189.84 75.53,189.10 84.93,187.95 95.72,195.32 104.90,189.34 117.20,195.59 128.15,188.39 138.72,194.34 149.00,194.70 159.69,196.49 169.46,204.68 182.00,198.43" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="198.43" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="28.75" cy="187.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="40.41" cy="184.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="52.70" cy="181.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="62.45" cy="189.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="75.53" cy="189.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="84.93" cy="187.95" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="95.72" cy="195.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="104.90" cy="189.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="117.20" cy="195.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="128.15" cy="188.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="138.72" cy="194.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="149.00" cy="194.70" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="159.69" cy="196.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="169.46" cy="204.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="198.43" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x7. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 442 → 910 → 40 → 381 → 873 → 28 → 959 → 562 → 400</title>
+<polyline points="211.00,197.88 220.62,196.07 231.75,203.36 244.67,197.57 258.56,200.87 269.43,194.23 281.39,197.60 287.12,187.65 300.56,182.64 309.64,185.13 322.22,186.93 330.35,198.40 340.82,195.23 353.79,199.37 358.63,201.64 371.00,197.88" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="197.88" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="220.62" cy="196.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="231.75" cy="203.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="244.67" cy="197.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="258.56" cy="200.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="269.43" cy="194.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="281.39" cy="197.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="287.12" cy="187.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="300.56" cy="182.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="309.64" cy="185.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="322.22" cy="186.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="330.35" cy="198.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="340.82" cy="195.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="353.79" cy="199.37" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="358.63" cy="201.64" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="197.88" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x8. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 442 → 910 → 40 → 381 → 873 → 574 → 926 → 562 → 400</title>
+<polyline points="400.00,197.88 409.62,196.07 420.75,203.36 433.67,197.57 447.56,200.87 458.43,194.23 470.39,197.60 476.12,187.65 489.56,182.64 498.64,185.13 511.22,186.93 519.35,198.40 525.52,201.69 537.75,196.40 547.63,201.64 560.00,197.88" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="197.88" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="409.62" cy="196.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="420.75" cy="203.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="433.67" cy="197.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="447.56" cy="200.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="458.43" cy="194.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="470.39" cy="197.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="476.12" cy="187.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="489.56" cy="182.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="498.64" cy="185.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="511.22" cy="186.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="519.35" cy="198.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="525.52" cy="201.69" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="537.75" cy="196.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="547.63" cy="201.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="197.88" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x9. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 40 → 381 → 873 → 28 → 959 → 562 → 400</title>
+<polyline points="589.00,196.63 598.62,194.83 609.75,202.12 622.67,196.32 636.56,199.62 647.43,192.98 659.39,196.35 670.15,198.77 682.40,196.97 687.64,183.88 700.22,185.68 708.35,197.15 718.82,193.98 731.79,198.12 736.63,200.39 749.00,196.63" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="196.63" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="598.62" cy="194.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="609.75" cy="202.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="622.67" cy="196.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="636.56" cy="199.62" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="647.43" cy="192.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="659.39" cy="196.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="670.15" cy="198.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="682.40" cy="196.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="687.64" cy="183.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="700.22" cy="185.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="708.35" cy="197.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="718.82" cy="193.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="731.79" cy="198.12" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="736.63" cy="200.39" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="196.63" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x10. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 40 → 381 → 873 → 574 → 926 → 562 → 400</title>
+<polyline points="778.00,196.63 787.62,194.83 798.75,202.12 811.67,196.32 825.56,199.62 836.43,192.98 848.39,196.35 859.15,198.77 871.40,196.97 876.64,183.88 889.22,185.68 897.35,197.15 903.52,200.44 915.75,195.15 925.63,200.39 938.00,196.63" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="196.63" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="787.62" cy="194.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="798.75" cy="202.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="811.67" cy="196.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="825.56" cy="199.62" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="836.43" cy="192.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="848.39" cy="196.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="859.15" cy="198.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="871.40" cy="196.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="876.64" cy="183.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="889.22" cy="185.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="897.35" cy="197.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="903.52" cy="200.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="915.75" cy="195.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="925.63" cy="200.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="196.63" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x11. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 947 → 492 → 873 → 28 → 959 → 562 → 400</title>
+<polyline points="22.00,228.82 31.62,227.02 42.75,234.31 55.67,228.51 69.56,231.82 80.43,225.17 92.39,228.54 103.15,230.96 115.40,229.16 124.62,237.68 135.76,240.83 141.35,229.34 151.82,226.17 164.79,230.31 169.63,232.59 182.00,228.82" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="228.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="31.62" cy="227.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="42.75" cy="234.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="55.67" cy="228.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="69.56" cy="231.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="80.43" cy="225.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="92.39" cy="228.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="103.15" cy="230.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="115.40" cy="229.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="124.62" cy="237.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="135.76" cy="240.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="141.35" cy="229.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="151.82" cy="226.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="164.79" cy="230.31" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="169.63" cy="232.59" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="228.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x12. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 947 → 492 → 873 → 574 → 926 → 562 → 400</title>
+<polyline points="211.00,228.82 220.62,227.02 231.75,234.31 244.67,228.51 258.56,231.82 269.43,225.17 281.39,228.54 292.15,230.96 304.40,229.16 313.62,237.68 324.76,240.83 330.35,229.34 336.52,232.64 348.75,227.35 358.63,232.59 371.00,228.82" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="228.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="220.62" cy="227.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="231.75" cy="234.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="244.67" cy="228.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="258.56" cy="231.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="269.43" cy="225.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="281.39" cy="228.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="292.15" cy="230.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="304.40" cy="229.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="313.62" cy="237.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="324.76" cy="240.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="330.35" cy="229.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="336.52" cy="232.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="348.75" cy="227.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="358.63" cy="232.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="228.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x13. 400 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 947 → 715 → 674 → 28 → 959 → 562 → 400</title>
+<polyline points="400.00,230.60 409.62,228.79 420.75,236.08 433.67,230.29 447.56,233.59 458.43,226.94 470.39,230.32 481.15,232.74 493.40,230.94 502.62,239.45 511.09,234.83 522.93,226.55 529.82,227.95 542.79,232.09 547.63,234.36 560.00,230.60" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="230.60" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="409.62" cy="228.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="420.75" cy="236.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="433.67" cy="230.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="447.56" cy="233.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="458.43" cy="226.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="470.39" cy="230.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="481.15" cy="232.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="493.40" cy="230.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="502.62" cy="239.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="511.09" cy="234.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="522.93" cy="226.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="529.82" cy="227.95" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="542.79" cy="232.09" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="547.63" cy="234.36" r="2.33" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="230.60" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x14. 426 → 1 → 760 → 123 → 985 → 800 → 476 → 181 → 725 → 316 → 249 → 189 → 466 → 365 → 162 → 426</title>
+<polyline points="589.00,235.84 599.99,242.54 609.13,233.87 621.23,239.57 631.14,230.43 643.72,237.37 653.97,230.23 665.98,237.22 674.86,233.00 685.71,229.46 696.35,223.28 707.04,231.04 714.83,240.67 726.39,233.31 736.80,242.72 749.00,235.84" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="235.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="599.99" cy="242.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="609.13" cy="233.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="621.23" cy="239.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="631.14" cy="230.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="643.72" cy="237.37" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="653.97" cy="230.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="665.98" cy="237.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="674.86" cy="233.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="685.71" cy="229.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="696.35" cy="223.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="707.04" cy="231.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="714.83" cy="240.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="726.39" cy="233.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="736.80" cy="242.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="235.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x15. 426 → 1 → 760 → 123 → 985 → 800 → 476 → 181 → 725 → 316 → 249 → 189 → 742 → 365 → 162 → 426</title>
+<polyline points="778.00,235.84 788.99,242.54 798.13,233.87 810.23,239.57 820.14,230.43 832.72,237.37 842.97,230.23 854.98,237.22 863.86,233.00 874.71,229.46 885.35,223.28 896.04,231.04 908.04,224.66 915.39,233.31 925.80,242.72 938.00,235.84" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="235.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="788.99" cy="242.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="798.13" cy="233.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.23" cy="239.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="820.14" cy="230.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="832.72" cy="237.37" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="842.97" cy="230.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="854.98" cy="237.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="863.86" cy="233.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="874.71" cy="229.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="885.35" cy="223.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="896.04" cy="231.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="908.04" cy="224.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="915.39" cy="233.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="925.80" cy="242.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="235.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x16. 487 → 285 → 806 → 636 → 638 → 592 → 129 → 442 → 910 → 40 → 381 → 873 → 28 → 959 → 510 → 487</title>
+<polyline points="22.00,279.32 28.29,276.07 39.43,283.36 52.34,277.57 66.24,280.87 77.10,274.23 89.07,277.60 94.79,267.65 108.24,262.64 117.31,265.13 129.90,266.93 138.03,278.40 148.49,275.23 161.47,279.37 170.11,272.41 182.00,279.32" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="279.32" r="3.0" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="28.29" cy="276.07" r="2.38" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="39.43" cy="283.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="52.34" cy="277.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="66.24" cy="280.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="77.10" cy="274.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="89.07" cy="277.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="94.79" cy="267.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="108.24" cy="262.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="117.31" cy="265.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="129.90" cy="266.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="138.03" cy="278.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="148.49" cy="275.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="161.47" cy="279.37" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.11" cy="272.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="279.32" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x17. 487 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 40 → 381 → 873 → 28 → 959 → 510 → 487</title>
+<polyline points="211.00,278.08 217.29,274.83 228.43,282.12 241.34,276.32 255.24,279.62 266.10,272.98 278.07,276.35 288.82,278.77 301.08,276.97 306.31,263.88 318.90,265.68 327.03,277.15 337.49,273.98 350.47,278.12 359.11,271.16 371.00,278.08" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="278.08" r="3.0" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="217.29" cy="274.83" r="2.38" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="228.43" cy="282.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="241.34" cy="276.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="255.24" cy="279.62" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="266.10" cy="272.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="278.07" cy="276.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="288.82" cy="278.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="301.08" cy="276.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="306.31" cy="263.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="318.90" cy="265.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="327.03" cy="277.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="337.49" cy="273.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="350.47" cy="278.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="359.11" cy="271.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="278.08" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x18. 487 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 947 → 492 → 873 → 28 → 959 → 510 → 487</title>
+<polyline points="400.00,271.18 406.29,267.93 417.43,275.22 430.34,269.42 444.24,272.72 455.10,266.08 467.07,269.45 477.82,271.87 490.08,270.07 499.30,278.58 510.43,281.74 516.03,270.25 526.49,267.08 539.47,271.22 548.11,264.26 560.00,271.18" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="271.18" r="3.0" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="406.29" cy="267.93" r="2.38" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="417.43" cy="275.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="430.34" cy="269.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="444.24" cy="272.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="455.10" cy="266.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="467.07" cy="269.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="477.82" cy="271.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="490.08" cy="270.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="499.30" cy="278.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="510.43" cy="281.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="516.03" cy="270.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="526.49" cy="267.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="539.47" cy="271.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="548.11" cy="264.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="271.18" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x19. 487 → 285 → 806 → 636 → 638 → 592 → 129 → 726 → 144 → 947 → 715 → 674 → 28 → 959 → 510 → 487</title>
+<polyline points="589.00,272.75 595.29,269.50 606.43,276.79 619.34,270.99 633.24,274.30 644.10,267.65 656.07,271.03 666.82,273.45 679.08,271.64 688.30,280.16 696.77,275.54 708.60,267.26 715.49,268.65 728.47,272.80 737.11,265.84 749.00,272.75" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="272.75" r="3.0" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="595.29" cy="269.50" r="2.38" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="606.43" cy="276.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="619.34" cy="270.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="633.24" cy="274.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="644.10" cy="267.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="656.07" cy="271.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="666.82" cy="273.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="679.08" cy="271.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="688.30" cy="280.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="696.77" cy="275.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="708.60" cy="267.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="715.49" cy="268.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="728.47" cy="272.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.11" cy="265.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="272.75" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x20. 732 → 166 → 978 → 871 → 994 → 204 → 75 → 754 → 191 → 589 → 468 → 21 → 524 → 87 → 131 → 732</title>
+<polyline points="778.00,273.07 789.65,274.68 800.47,270.41 810.39,279.36 820.89,271.95 832.67,280.50 843.29,276.11 850.67,285.20 863.03,277.93 876.34,275.58 889.97,272.81 897.92,264.53 912.35,263.33 919.29,260.80 932.45,261.00 938.00,273.07" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="273.07" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="789.65" cy="274.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="800.47" cy="270.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.39" cy="279.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="820.89" cy="271.95" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="832.67" cy="280.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="843.29" cy="276.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="850.67" cy="285.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="863.03" cy="277.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="876.34" cy="275.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="889.97" cy="272.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="897.92" cy="264.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="912.35" cy="263.33" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="919.29" cy="260.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="932.45" cy="261.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="273.07" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x21. 732 → 166 → 978 → 871 → 994 → 204 → 75 → 754 → 191 → 589 → 468 → 480 → 444 → 362 → 216 → 732</title>
+<polyline points="22.00,307.75 33.65,309.36 44.47,305.09 54.39,314.04 64.89,306.63 76.67,315.17 87.29,310.78 94.67,319.88 107.03,312.60 120.34,310.26 133.97,307.49 138.41,319.57 152.26,320.91 160.01,310.41 172.82,314.93 182.00,307.75" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="307.75" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="33.65" cy="309.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="44.47" cy="305.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="54.39" cy="314.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="64.89" cy="306.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="76.67" cy="315.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="87.29" cy="310.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="94.67" cy="319.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="107.03" cy="312.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="120.34" cy="310.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="133.97" cy="307.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="138.41" cy="319.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="152.26" cy="320.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="160.01" cy="310.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="172.82" cy="314.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="307.75" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x22. 732 → 166 → 978 → 871 → 994 → 204 → 75 → 769 → 191 → 589 → 468 → 21 → 524 → 87 → 131 → 732</title>
+<polyline points="211.00,315.43 222.65,317.04 233.47,312.77 243.39,321.71 253.89,314.30 265.67,322.85 276.29,318.46 289.33,318.16 296.03,320.28 309.34,317.93 322.97,315.16 330.92,306.88 345.35,305.69 352.29,303.15 365.45,303.35 371.00,315.43" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="315.43" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="222.65" cy="317.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="233.47" cy="312.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="243.39" cy="321.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="253.89" cy="314.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="265.67" cy="322.85" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="276.29" cy="318.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="289.33" cy="318.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="296.03" cy="320.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="309.34" cy="317.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="322.97" cy="315.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="330.92" cy="306.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="345.35" cy="305.69" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="352.29" cy="303.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="365.45" cy="303.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="315.43" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x23. 732 → 166 → 978 → 871 → 994 → 204 → 75 → 769 → 191 → 589 → 468 → 21 → 524 → 362 → 216 → 732</title>
+<polyline points="400.00,314.16 411.65,315.77 422.47,311.50 432.39,320.44 442.89,313.04 454.67,321.58 465.29,317.19 478.33,316.89 485.03,319.01 498.34,316.66 511.97,313.90 519.92,305.61 534.35,304.42 538.01,316.82 550.82,321.34 560.00,314.16" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="314.16" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="411.65" cy="315.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="422.47" cy="311.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="432.39" cy="320.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="442.89" cy="313.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="454.67" cy="321.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="465.29" cy="317.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="478.33" cy="316.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="485.03" cy="319.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="498.34" cy="316.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="511.97" cy="313.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="519.92" cy="305.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="534.35" cy="304.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="538.01" cy="316.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="550.82" cy="321.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="314.16" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x24. 732 → 166 → 978 → 871 → 994 → 204 → 75 → 769 → 191 → 589 → 468 → 480 → 444 → 362 → 216 → 732</title>
+<polyline points="589.00,307.75 600.65,309.36 611.47,305.09 621.39,314.04 631.89,306.63 643.67,315.17 654.29,310.78 667.33,310.48 674.03,312.60 687.34,310.26 700.97,307.49 705.41,319.57 719.26,320.91 727.01,310.41 739.82,314.93 749.00,307.75" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="307.75" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="600.65" cy="309.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="611.47" cy="305.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="621.39" cy="314.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="631.89" cy="306.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="643.67" cy="315.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="654.29" cy="310.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="667.33" cy="310.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="674.03" cy="312.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="687.34" cy="310.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="700.97" cy="307.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="705.41" cy="319.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="719.26" cy="320.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="727.01" cy="310.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="739.82" cy="314.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="307.75" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x25. 801 → 615 → 418 → 34 → 600 → 296 → 733 → 741 → 521 → 348 → 102 → 242 → 877 → 916 → 810 → 801</title>
+<polyline points="778.00,319.37 784.09,309.10 797.24,311.82 808.00,302.95 819.61,309.44 830.27,305.09 840.34,314.83 849.98,310.97 861.82,308.89 872.80,311.64 882.97,311.98 895.89,317.55 903.75,320.39 915.66,323.05 924.61,319.14 938.00,319.37" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="319.37" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="784.09" cy="309.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="797.24" cy="311.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="808.00" cy="302.95" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="819.61" cy="309.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="830.27" cy="305.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="840.34" cy="314.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="849.98" cy="310.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="861.82" cy="308.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="872.80" cy="311.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="882.97" cy="311.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="895.89" cy="317.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="903.75" cy="320.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="915.66" cy="323.05" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="924.61" cy="319.14" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="319.37" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x26. 815 → 345 → 579 → 575 → 901 → 422 → 192 → 442 → 910 → 40 → 381 → 730 → 706 → 226 → 33 → 815</title>
+<polyline points="22.00,346.41 30.68,355.54 42.07,353.16 54.28,360.76 63.78,352.56 75.98,354.31 88.53,351.14 96.13,361.39 109.57,356.38 118.65,358.87 131.23,360.67 139.94,352.16 152.08,356.07 160.26,346.46 169.74,344.61 182.00,346.41" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="346.41" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="30.68" cy="355.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="42.07" cy="353.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="54.28" cy="360.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="63.78" cy="352.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="75.98" cy="354.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="88.53" cy="351.14" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="96.13" cy="361.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="109.57" cy="356.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="118.65" cy="358.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="131.23" cy="360.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="139.94" cy="352.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="152.08" cy="356.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="160.26" cy="346.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="169.74" cy="344.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="346.41" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x27. 852 → 457 → 833 → 693 → 540 → 441 → 380 → 808 → 490 → 979 → 74 → 297 → 863 → 150 → 409 → 852</title>
+<polyline points="211.00,355.36 222.60,347.87 231.17,354.64 240.06,360.21 253.20,360.16 261.96,363.00 274.88,357.41 286.42,360.25 297.56,354.05 306.94,356.23 320.24,355.59 326.06,343.00 337.54,344.77 347.83,353.59 361.06,349.59 371.00,355.36" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="355.36" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="222.60" cy="347.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="231.17" cy="354.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="240.06" cy="360.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="253.20" cy="360.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="261.96" cy="363.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="274.88" cy="357.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="286.42" cy="360.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="297.56" cy="354.05" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="306.94" cy="356.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="320.24" cy="355.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="326.06" cy="343.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="337.54" cy="344.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="347.83" cy="353.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="361.06" cy="349.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="355.36" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x28. 880 → 615 → 418 → 34 → 600 → 296 → 733 → 741 → 521 → 348 → 102 → 242 → 269 → 652 → 432 → 880</title>
+<polyline points="400.00,350.83 405.83,351.85 418.99,354.57 429.74,345.70 441.35,352.20 452.01,347.84 462.08,357.58 471.72,353.73 483.56,351.64 494.54,354.40 504.71,354.73 517.63,360.30 525.85,353.98 538.59,359.07 546.97,348.12 560.00,350.83" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="350.83" r="2.27" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="405.83" cy="351.85" r="1.95" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="418.99" cy="354.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="429.74" cy="345.70" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="441.35" cy="352.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="452.01" cy="347.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="462.08" cy="357.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="471.72" cy="353.73" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="483.56" cy="351.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="494.54" cy="354.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="504.71" cy="354.73" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="517.63" cy="360.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="525.85" cy="353.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="538.59" cy="359.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="546.97" cy="348.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="350.83" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path x29. 936 → 836 → 853 → 784 → 179 → 669 → 750 → 392 → 340 → 673 → 539 → 265 → 747 → 837 → 787 → 936</title>
+<polyline points="589.00,357.34 601.10,351.35 607.08,353.90 620.72,352.62 629.14,362.31 641.88,357.68 654.30,363.24 662.27,354.36 675.41,353.44 684.28,345.52 696.45,342.76 705.76,353.22 718.31,347.39 728.39,356.19 739.50,349.58 749.00,357.34" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="357.34" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="601.10" cy="351.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="607.08" cy="353.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="620.72" cy="352.62" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="629.14" cy="362.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="641.88" cy="357.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="654.30" cy="363.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="662.27" cy="354.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="675.41" cy="353.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="684.28" cy="345.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="696.45" cy="342.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="705.76" cy="353.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="718.31" cy="347.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="728.39" cy="356.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="739.50" cy="349.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="357.34" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<polyline points="778.00,342.00 778.00,358.00" fill="none" stroke="#5d554d" stroke-width="1.8"/>
+<polyline points="778.00,350.00 811.00,350.00" fill="none" stroke="#5d554d" stroke-width="1.8"/>
+<polyline points="938.00,342.00 938.00,358.00" fill="none" stroke="#5d554d" stroke-width="1.8"/>
+<polyline points="938.00,350.00 905.00,350.00" fill="none" stroke="#5d554d" stroke-width="1.8"/>
+<text x="858.0" y="357.0" font-size="20" text-anchor="middle" fill="#20191b">27.46 Å</text>
+<polyline points="8.00,380.00 952.00,380.00" fill="none" stroke="#a69b87" stroke-width="1.5"/>
+<text x="8.0" y="408.0" font-size="22" text-anchor="start" font-weight="700" fill="#20191b">35 paths along y</text>
+<text x="952.0" y="408.0" font-size="19" text-anchor="end" fill="#5d554d">Cell shift (0, 1, 0)</text>
+<g><title>Path y1. 109 → 625 → 588 → 851 → 558 → 906 → 545 → 847 → 97 → 904 → 844 → 35 → 233 → 139 → 409 → 109</title>
+<polyline points="22.00,429.40 28.42,439.88 38.98,447.49 50.90,441.67 61.21,449.93 74.85,447.40 83.87,445.50 95.17,438.87 106.38,444.51 117.32,443.39 130.75,442.16 135.34,430.05 149.08,433.94 158.37,424.07 169.12,433.17 182.00,429.40" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="429.40" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="28.42" cy="439.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="38.98" cy="447.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="50.90" cy="441.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="61.21" cy="449.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="74.85" cy="447.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="83.87" cy="445.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="95.17" cy="438.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="106.38" cy="444.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="117.32" cy="443.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="130.75" cy="442.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="135.34" cy="430.05" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="149.08" cy="433.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="158.37" cy="424.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="169.12" cy="433.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="429.40" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y2. 121 → 722 → 529 → 591 → 577 → 736 → 42 → 970 → 196 → 956 → 639 → 370 → 819 → 150 → 863 → 121</title>
+<polyline points="211.00,431.37 219.08,440.36 230.64,443.24 240.72,435.61 249.79,436.35 262.17,431.88 271.41,436.75 283.94,432.06 293.83,431.26 306.09,435.97 316.87,433.15 328.95,440.24 336.78,430.76 349.95,433.94 358.49,436.97 371.00,431.37" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="431.37" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="219.08" cy="440.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="230.64" cy="443.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="240.72" cy="435.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="249.79" cy="436.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="262.17" cy="431.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="271.41" cy="436.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="283.94" cy="432.06" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="293.83" cy="431.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="306.09" cy="435.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="316.87" cy="433.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="328.95" cy="440.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="336.78" cy="430.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="349.95" cy="433.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="358.49" cy="436.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="431.37" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y3. 121 → 968 → 120 → 18 → 577 → 736 → 42 → 970 → 196 → 956 → 639 → 370 → 819 → 150 → 863 → 121</title>
+<polyline points="400.00,433.93 405.39,433.26 418.44,439.00 429.66,431.20 438.79,438.91 451.17,434.44 460.41,439.31 472.94,434.62 482.83,433.82 495.09,438.53 505.87,435.71 517.95,442.80 525.78,433.32 538.95,436.50 547.49,439.53 560.00,433.93" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="433.93" r="1.96" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="405.39" cy="433.26" r="1.77" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="418.44" cy="439.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="429.66" cy="431.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="438.79" cy="438.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="451.17" cy="434.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="460.41" cy="439.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="472.94" cy="434.62" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="482.83" cy="433.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="495.09" cy="438.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="505.87" cy="435.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="517.95" cy="442.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="525.78" cy="433.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="538.95" cy="436.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="547.49" cy="439.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="433.93" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y4. 205 → 303 → 588 → 851 → 558 → 906 → 545 → 847 → 97 → 904 → 844 → 382 → 230 → 186 → 842 → 205</title>
+<polyline points="589.00,450.39 600.51,445.58 601.88,432.23 613.81,426.41 624.12,434.67 637.75,432.14 646.77,430.24 658.07,423.61 669.29,429.25 680.22,428.13 693.66,426.90 701.80,433.44 715.01,429.77 726.05,437.84 737.02,443.22 749.00,450.39" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="450.39" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="600.51" cy="445.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="601.88" cy="432.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="613.81" cy="426.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="624.12" cy="434.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="637.75" cy="432.14" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="646.77" cy="430.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="658.07" cy="423.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="669.29" cy="429.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="680.22" cy="428.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="693.66" cy="426.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="701.80" cy="433.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="715.01" cy="429.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="726.05" cy="437.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.02" cy="443.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="450.39" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y5. 205 → 303 → 656 → 649 → 202 → 966 → 356 → 681 → 55 → 541 → 452 → 224 → 478 → 186 → 842 → 205</title>
+<polyline points="778.00,441.58 789.51,436.76 800.49,444.96 810.25,438.89 820.81,444.97 831.04,435.96 846.04,439.00 857.57,434.09 867.03,432.46 877.78,441.31 890.19,437.68 896.48,437.74 908.61,439.52 915.05,429.03 926.02,434.41 938.00,441.58" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="441.58" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="789.51" cy="436.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="800.49" cy="444.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.25" cy="438.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="820.81" cy="444.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="831.04" cy="435.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="846.04" cy="439.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="857.57" cy="434.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="867.03" cy="432.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="877.78" cy="441.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="890.19" cy="437.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="896.48" cy="437.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="908.61" cy="439.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="915.05" cy="429.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.02" cy="434.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="441.58" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y6. 205 → 303 → 656 → 649 → 202 → 966 → 356 → 681 → 55 → 541 → 452 → 281 → 73 → 169 → 842 → 205</title>
+<polyline points="22.00,479.87 33.51,475.05 44.49,483.25 54.25,477.18 64.81,483.26 75.04,474.24 90.04,477.29 101.57,472.38 111.03,470.74 121.78,479.60 134.19,475.97 146.25,480.96 150.77,478.01 163.82,480.19 170.02,472.70 182.00,479.87" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="479.87" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="33.51" cy="475.05" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="44.49" cy="483.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="54.25" cy="477.18" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="64.81" cy="483.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="75.04" cy="474.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="90.04" cy="477.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="101.57" cy="472.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="111.03" cy="470.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="121.78" cy="479.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="134.19" cy="475.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="146.25" cy="480.96" r="2.35" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="150.77" cy="478.01" r="2.35" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="163.82" cy="480.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.02" cy="472.70" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="479.87" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y7. 205 → 303 → 656 → 649 → 202 → 966 → 356 → 681 → 55 → 541 → 452 → 281 → 478 → 186 → 842 → 205</title>
+<polyline points="211.00,481.58 222.51,476.76 233.49,484.96 243.25,478.89 253.81,484.97 264.04,475.96 279.04,479.00 290.57,474.09 300.03,472.46 310.78,481.31 323.19,477.68 335.25,482.68 341.61,479.52 348.05,469.03 359.02,474.41 371.00,481.58" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="481.58" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="222.51" cy="476.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="233.49" cy="484.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="243.25" cy="478.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="253.81" cy="484.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="264.04" cy="475.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="279.04" cy="479.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="290.57" cy="474.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="300.03" cy="472.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="310.78" cy="481.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="323.19" cy="477.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="335.25" cy="482.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="341.61" cy="479.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="348.05" cy="469.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="359.02" cy="474.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="481.58" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y8. 205 → 303 → 656 → 649 → 202 → 966 → 356 → 681 → 55 → 541 → 452 → 382 → 230 → 186 → 842 → 205</title>
+<polyline points="400.00,485.61 411.51,480.80 422.49,489.00 432.25,482.93 442.81,489.00 453.04,479.99 468.04,483.04 479.57,478.13 489.03,476.49 499.78,485.35 512.19,481.71 512.80,468.67 526.01,465.00 537.05,473.07 548.02,478.45 560.00,485.61" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="485.61" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="411.51" cy="480.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="422.49" cy="489.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="432.25" cy="482.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="442.81" cy="489.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="453.04" cy="479.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="468.04" cy="483.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="479.57" cy="478.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="489.03" cy="476.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="499.78" cy="485.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="512.19" cy="481.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="512.80" cy="468.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="526.01" cy="465.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="537.05" cy="473.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="548.02" cy="478.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="485.61" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y9. 205 → 303 → 656 → 649 → 202 → 966 → 356 → 681 → 55 → 904 → 844 → 382 → 230 → 186 → 842 → 205</title>
+<polyline points="589.00,487.05 600.51,482.23 611.49,490.43 621.25,484.36 631.81,490.44 642.04,481.43 657.04,484.47 668.57,479.56 678.03,477.93 680.22,464.79 693.66,463.56 701.80,470.10 715.01,466.43 726.05,474.50 737.02,479.88 749.00,487.05" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="487.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="600.51" cy="482.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="611.49" cy="490.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="621.25" cy="484.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="631.81" cy="490.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="642.04" cy="481.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="657.04" cy="484.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="668.57" cy="479.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="678.03" cy="477.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="680.22" cy="464.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="693.66" cy="463.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="701.80" cy="470.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="715.01" cy="466.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="726.05" cy="474.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.02" cy="479.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="487.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y10. 205 → 303 → 656 → 649 → 202 → 966 → 356 → 681 → 97 → 904 → 844 → 382 → 230 → 186 → 842 → 205</title>
+<polyline points="778.00,487.05 789.51,482.23 800.49,490.43 810.25,484.36 820.81,490.44 831.04,481.43 846.04,484.47 857.57,479.56 858.29,465.90 869.22,464.79 882.66,463.56 890.80,470.10 904.01,466.43 915.05,474.50 926.02,479.88 938.00,487.05" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="487.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="789.51" cy="482.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="800.49" cy="490.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.25" cy="484.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="820.81" cy="490.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="831.04" cy="481.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="846.04" cy="484.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="857.57" cy="479.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="858.29" cy="465.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="869.22" cy="464.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="882.66" cy="463.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="890.80" cy="470.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="904.01" cy="466.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="915.05" cy="474.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.02" cy="479.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="487.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y11. 205 → 303 → 656 → 649 → 202 → 966 → 449 → 971 → 252 → 114 → 4 → 382 → 230 → 186 → 842 → 205</title>
+<polyline points="22.00,526.59 33.51,521.78 44.49,529.98 54.25,523.91 64.81,529.98 75.04,520.97 86.21,519.68 94.51,509.58 107.48,514.85 115.88,504.02 129.15,504.29 134.80,509.64 148.01,505.97 159.05,514.05 170.02,519.43 182.00,526.59" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="526.59" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="33.51" cy="521.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="44.49" cy="529.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="54.25" cy="523.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="64.81" cy="529.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="75.04" cy="520.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="86.21" cy="519.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="94.51" cy="509.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="107.48" cy="514.85" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="115.88" cy="504.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="129.15" cy="504.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="134.80" cy="509.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="148.01" cy="505.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="159.05" cy="514.05" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.02" cy="519.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="526.59" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y12. 205 → 303 → 656 → 649 → 558 → 906 → 545 → 847 → 97 → 904 → 844 → 382 → 230 → 186 → 842 → 205</title>
+<polyline points="211.00,528.70 222.51,523.88 233.49,532.08 243.25,526.01 246.12,512.98 259.75,510.45 268.77,508.54 280.07,501.92 291.29,507.55 302.22,506.44 315.66,505.21 323.80,511.75 337.01,508.08 348.05,516.15 359.02,521.53 371.00,528.70" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="528.70" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="222.51" cy="523.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="233.49" cy="532.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="243.25" cy="526.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="246.12" cy="512.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="259.75" cy="510.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="268.77" cy="508.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="280.07" cy="501.92" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="291.29" cy="507.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="302.22" cy="506.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="315.66" cy="505.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="323.80" cy="511.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="337.01" cy="508.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="348.05" cy="516.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="359.02" cy="521.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="528.70" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y13. 239 → 935 → 110 → 649 → 202 → 966 → 356 → 681 → 55 → 541 → 452 → 224 → 478 → 618 → 54 → 239</title>
+<polyline points="400.00,515.84 410.30,524.21 424.56,518.71 428.55,516.23 439.11,522.30 449.34,513.29 464.34,516.34 475.87,511.43 485.33,509.79 496.08,518.65 508.49,515.01 514.78,515.07 526.91,516.86 536.83,520.89 548.73,513.47 560.00,515.84" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="515.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="410.30" cy="524.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="424.56" cy="518.71" r="2.0" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="428.55" cy="516.23" r="2.0" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="439.11" cy="522.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="449.34" cy="513.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="464.34" cy="516.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="475.87" cy="511.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="485.33" cy="509.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="496.08" cy="518.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="508.49" cy="515.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="514.78" cy="515.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="526.91" cy="516.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="536.83" cy="520.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="548.73" cy="513.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="515.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y14. 239 → 935 → 110 → 649 → 202 → 966 → 356 → 681 → 55 → 541 → 452 → 281 → 478 → 618 → 54 → 239</title>
+<polyline points="589.00,515.84 599.30,524.21 613.56,518.71 617.55,516.23 628.11,522.30 638.34,513.29 653.34,516.34 664.87,511.43 674.33,509.79 685.08,518.65 697.49,515.01 709.55,520.01 715.91,516.86 725.83,520.89 737.73,513.47 749.00,515.84" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="515.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="599.30" cy="524.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="613.56" cy="518.71" r="2.0" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="617.55" cy="516.23" r="2.0" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="628.11" cy="522.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="638.34" cy="513.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="653.34" cy="516.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="664.87" cy="511.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="674.33" cy="509.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="685.08" cy="518.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="697.49" cy="515.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="709.55" cy="520.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="715.91" cy="516.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="725.83" cy="520.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.73" cy="513.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="515.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y15. 239 → 935 → 110 → 686 → 590 → 17 → 356 → 681 → 55 → 541 → 452 → 224 → 478 → 618 → 54 → 239</title>
+<polyline points="778.00,515.84 788.30,524.21 802.56,518.71 814.21,513.87 827.15,516.76 831.65,511.88 842.34,516.34 853.87,511.43 863.33,509.79 874.08,518.65 886.49,515.01 892.78,515.07 904.91,516.86 914.83,520.89 926.73,513.47 938.00,515.84" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="515.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="788.30" cy="524.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="802.56" cy="518.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="814.21" cy="513.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="827.15" cy="516.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="831.65" cy="511.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="842.34" cy="516.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="853.87" cy="511.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="863.33" cy="509.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="874.08" cy="518.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="886.49" cy="515.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="892.78" cy="515.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="904.91" cy="516.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="914.83" cy="520.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.73" cy="513.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="515.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y16. 239 → 935 → 110 → 686 → 590 → 17 → 356 → 681 → 55 → 541 → 452 → 281 → 478 → 618 → 54 → 239</title>
+<polyline points="22.00,555.84 32.30,564.21 46.56,558.71 58.21,553.87 71.15,556.76 75.65,551.88 86.34,556.34 97.87,551.43 107.33,549.79 118.08,558.65 130.49,555.01 142.55,560.01 148.91,556.86 158.83,560.89 170.73,553.47 182.00,555.84" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="555.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="32.30" cy="564.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="46.56" cy="558.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="58.21" cy="553.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="71.15" cy="556.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="75.65" cy="551.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="86.34" cy="556.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="97.87" cy="551.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="107.33" cy="549.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="118.08" cy="558.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="130.49" cy="555.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="142.55" cy="560.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="148.91" cy="556.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="158.83" cy="560.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.73" cy="553.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="555.84" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y17. 239 → 935 → 110 → 686 → 590 → 445 → 520 → 88 → 502 → 32 → 975 → 224 → 478 → 618 → 54 → 239</title>
+<polyline points="211.00,554.83 221.30,563.20 235.56,557.70 247.21,552.86 260.15,555.75 269.89,552.59 280.82,560.16 291.33,555.75 300.59,550.80 312.45,557.58 321.27,562.22 325.78,554.07 337.91,555.85 347.83,559.88 359.73,552.46 371.00,554.83" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="554.83" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="221.30" cy="563.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="235.56" cy="557.70" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="247.21" cy="552.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="260.15" cy="555.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="269.89" cy="552.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="280.82" cy="560.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="291.33" cy="555.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="300.59" cy="550.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="312.45" cy="557.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="321.27" cy="562.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="325.78" cy="554.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="337.91" cy="555.85" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="347.83" cy="559.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="359.73" cy="552.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="554.83" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y18. 239 → 935 → 110 → 686 → 590 → 445 → 520 → 88 → 502 → 32 → 975 → 497 → 312 → 618 → 54 → 239</title>
+<polyline points="400.00,554.04 410.30,562.41 424.56,556.91 436.21,552.07 449.15,554.96 458.89,551.80 469.82,559.36 480.33,554.95 489.59,550.01 501.45,556.79 510.27,561.43 520.20,563.99 532.72,559.72 536.83,559.09 548.73,551.66 560.00,554.04" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="554.04" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="410.30" cy="562.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="424.56" cy="556.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="436.21" cy="552.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="449.15" cy="554.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="458.89" cy="551.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="469.82" cy="559.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="480.33" cy="554.95" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="489.59" cy="550.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="501.45" cy="556.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="510.27" cy="561.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="520.20" cy="563.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="532.72" cy="559.72" r="1.73" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="536.83" cy="559.09" r="1.73" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="548.73" cy="551.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="554.04" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y19. 276 → 657 → 972 → 500 → 602 → 307 → 655 → 934 → 327 → 397 → 796 → 533 → 765 → 684 → 599 → 276</title>
+<polyline points="589.00,558.27 599.99,564.25 611.67,556.53 624.57,558.80 633.23,565.79 646.90,564.96 654.49,555.48 666.97,557.77 674.93,547.29 687.58,551.77 695.39,553.87 707.05,560.01 717.30,560.48 731.11,560.46 737.32,566.71 749.00,558.27" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="558.27" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="599.99" cy="564.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="611.67" cy="556.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="624.57" cy="558.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="633.23" cy="565.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="646.90" cy="564.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="654.49" cy="555.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="666.97" cy="557.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="674.93" cy="547.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="687.58" cy="551.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="695.39" cy="553.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="707.05" cy="560.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="717.30" cy="560.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="731.11" cy="560.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.32" cy="566.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="558.27" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y20. 276 → 657 → 972 → 500 → 602 → 307 → 655 → 934 → 709 → 948 → 796 → 533 → 765 → 684 → 599 → 276</title>
+<polyline points="778.00,554.82 788.99,560.80 800.67,553.08 813.57,555.35 822.23,562.34 835.90,561.52 843.49,552.03 855.97,554.32 864.19,563.58 876.65,561.76 884.39,550.42 896.05,556.57 906.30,557.03 920.11,557.02 926.32,563.26 938.00,554.82" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="554.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="788.99" cy="560.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="800.67" cy="553.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="813.57" cy="555.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="822.23" cy="562.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="835.90" cy="561.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="843.49" cy="552.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="855.97" cy="554.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="864.19" cy="563.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="876.65" cy="561.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="884.39" cy="550.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="896.05" cy="556.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="906.30" cy="557.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="920.11" cy="557.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.32" cy="563.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="554.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y21. 428 → 611 → 461 → 124 → 663 → 562 → 959 → 510 → 879 → 892 → 453 → 273 → 837 → 787 → 738 → 428</title>
+<polyline points="22.00,597.40 33.34,592.09 43.86,599.39 54.32,593.16 65.45,589.80 77.11,584.07 85.81,594.44 95.97,592.13 108.86,590.28 118.70,600.33 133.41,605.04 146.52,600.63 156.10,609.93 163.93,603.83 170.36,592.01 182.00,597.40" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="597.40" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="33.34" cy="592.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="43.86" cy="599.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="54.32" cy="593.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="65.45" cy="589.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="77.11" cy="584.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="85.81" cy="594.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="95.97" cy="592.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="108.86" cy="590.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="118.70" cy="600.33" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="133.41" cy="605.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="146.52" cy="600.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="156.10" cy="609.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="163.93" cy="603.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.36" cy="592.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="597.40" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y22. 429 → 868 → 206 → 946 → 640 → 430 → 612 → 913 → 564 → 208 → 995 → 911 → 584 → 475 → 275 → 429</title>
+<polyline points="211.00,590.82 221.19,598.63 231.67,590.53 243.69,596.35 255.99,593.53 269.22,592.87 279.44,587.21 291.08,593.08 298.19,603.38 309.59,598.82 320.60,606.79 330.06,597.38 334.43,590.66 348.14,594.16 359.14,595.11 371.00,590.82" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="590.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="221.19" cy="598.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="231.67" cy="590.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="243.69" cy="596.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="255.99" cy="593.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="269.22" cy="592.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="279.44" cy="587.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="291.08" cy="593.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="298.19" cy="603.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="309.59" cy="598.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="320.60" cy="606.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="330.06" cy="597.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="334.43" cy="590.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="348.14" cy="594.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="359.14" cy="595.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="590.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y23. 429 → 868 → 206 → 946 → 640 → 430 → 612 → 913 → 564 → 208 → 995 → 911 → 996 → 140 → 275 → 429</title>
+<polyline points="400.00,590.82 410.19,598.63 420.67,590.53 432.69,596.35 444.99,593.53 458.22,592.87 468.44,587.21 480.08,593.08 487.19,603.38 498.59,598.82 509.60,606.79 519.06,597.38 531.06,600.34 542.75,592.23 548.14,595.11 560.00,590.82" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="590.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="410.19" cy="598.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="420.67" cy="590.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="432.69" cy="596.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="444.99" cy="593.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="458.22" cy="592.87" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="468.44" cy="587.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="480.08" cy="593.08" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="487.19" cy="603.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="498.59" cy="598.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="509.60" cy="606.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="519.06" cy="597.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="531.06" cy="600.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="542.75" cy="592.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="548.14" cy="595.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="590.82" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y24. 429 → 868 → 206 → 946 → 640 → 430 → 612 → 913 → 676 → 672 → 315 → 911 → 584 → 475 → 275 → 429</title>
+<polyline points="589.00,595.46 599.19,603.26 609.67,595.17 621.69,600.99 633.99,598.16 647.22,597.51 657.44,591.84 669.08,597.71 678.89,590.74 688.88,591.98 700.11,594.26 708.06,602.01 712.43,595.30 726.14,598.80 737.14,599.75 749.00,595.46" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="595.46" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="599.19" cy="603.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="609.67" cy="595.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="621.69" cy="600.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="633.99" cy="598.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="647.22" cy="597.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="657.44" cy="591.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="669.08" cy="597.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="678.89" cy="590.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="688.88" cy="591.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="700.11" cy="594.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="708.06" cy="602.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="712.43" cy="595.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="726.14" cy="598.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.14" cy="599.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="595.46" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y25. 429 → 868 → 206 → 946 → 640 → 430 → 612 → 913 → 676 → 672 → 315 → 911 → 996 → 140 → 275 → 429</title>
+<polyline points="778.00,594.60 788.19,602.40 798.67,594.31 810.69,600.13 822.99,597.31 836.22,596.65 846.44,590.99 858.08,596.85 867.89,589.88 877.88,591.12 889.11,593.40 897.06,601.15 909.06,604.12 920.75,596.01 926.14,598.89 938.00,594.60" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="594.60" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="788.19" cy="602.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="798.67" cy="594.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.69" cy="600.13" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="822.99" cy="597.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="836.22" cy="596.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="846.44" cy="590.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="858.08" cy="596.85" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="867.89" cy="589.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="877.88" cy="591.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="889.11" cy="593.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="897.06" cy="601.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="909.06" cy="604.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="920.75" cy="596.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.14" cy="598.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="594.60" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y26. 515 → 314 → 363 → 170 → 13 → 145 → 151 → 33 → 942 → 82 → 807 → 14 → 73 → 169 → 578 → 515</title>
+<polyline points="22.00,643.17 32.06,634.83 44.14,638.81 52.97,631.22 63.85,630.53 75.53,633.80 85.05,638.64 97.67,642.27 108.18,634.72 119.88,639.09 130.22,634.78 140.48,643.47 149.12,634.26 162.17,636.44 170.89,634.92 182.00,643.17" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="643.17" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="32.06" cy="634.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="44.14" cy="638.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="52.97" cy="631.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="63.85" cy="630.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="75.53" cy="633.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="85.05" cy="638.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="97.67" cy="642.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="108.18" cy="634.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="119.88" cy="639.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="130.22" cy="634.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="140.48" cy="643.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="149.12" cy="634.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="162.17" cy="636.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.89" cy="634.92" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="643.17" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y27. 516 → 607 → 104 → 929 → 260 → 66 → 293 → 421 → 557 → 859 → 645 → 179 → 784 → 711 → 190 → 516</title>
+<polyline points="211.00,638.01 222.69,630.60 233.94,638.69 243.29,636.10 254.50,642.49 265.60,637.06 277.24,643.40 286.31,633.27 295.47,641.47 309.48,640.58 317.63,632.54 330.10,639.23 336.72,637.44 348.94,640.67 360.06,637.31 371.00,638.01" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="638.01" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="222.69" cy="630.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="233.94" cy="638.69" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="243.29" cy="636.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="254.50" cy="642.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="265.60" cy="637.06" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="277.24" cy="643.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="286.31" cy="633.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="295.47" cy="641.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="309.48" cy="640.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="317.63" cy="632.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="330.10" cy="639.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="336.72" cy="637.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="348.94" cy="640.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="360.06" cy="637.31" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="638.01" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y28. 517 → 968 → 120 → 18 → 577 → 736 → 42 → 970 → 196 → 956 → 639 → 370 → 465 → 74 → 297 → 517</title>
+<polyline points="400.00,636.99 408.21,630.16 421.26,635.90 432.48,628.10 441.61,635.81 453.99,631.33 463.24,636.20 475.77,631.52 485.66,630.71 497.92,635.42 508.69,632.61 520.77,639.69 525.33,641.12 537.44,645.90 547.75,636.65 560.00,636.99" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="636.99" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="408.21" cy="630.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="421.26" cy="635.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="432.48" cy="628.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="441.61" cy="635.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="453.99" cy="631.33" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="463.24" cy="636.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="475.77" cy="631.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="485.66" cy="630.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="497.92" cy="635.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="508.69" cy="632.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="520.77" cy="639.69" r="2.04" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="525.33" cy="641.12" r="2.04" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="537.44" cy="645.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="547.75" cy="636.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="636.99" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y29. 625 → 588 → 851 → 558 → 906 → 545 → 847 → 97 → 904 → 844 → 382 → 230 → 186 → 842 → 96 → 625</title>
+<polyline points="589.00,628.21 599.56,635.81 611.48,630.00 621.79,638.26 635.42,635.73 644.45,633.82 655.74,627.19 666.96,632.83 677.89,631.72 691.33,630.49 699.48,637.02 712.69,633.35 723.73,641.43 734.70,646.81 739.10,635.32 749.00,628.21" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="628.21" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="599.56" cy="635.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="611.48" cy="630.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="621.79" cy="638.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="635.42" cy="635.73" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="644.45" cy="633.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="655.74" cy="627.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="666.96" cy="632.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="677.89" cy="631.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="691.33" cy="630.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="699.48" cy="637.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="712.69" cy="633.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="723.73" cy="641.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="734.70" cy="646.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="739.10" cy="635.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="628.21" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y30. 625 → 588 → 851 → 558 → 906 → 545 → 847 → 97 → 904 → 844 → 382 → 230 → 690 → 852 → 96 → 625</title>
+<polyline points="778.00,633.38 788.56,640.99 800.48,635.17 810.79,643.43 824.42,640.90 833.45,639.00 844.74,632.37 855.96,638.01 866.89,636.89 880.33,635.66 888.48,642.20 901.69,638.53 906.22,635.19 919.03,630.57 928.10,640.49 938.00,633.38" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="633.38" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="788.56" cy="640.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="800.48" cy="635.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="810.79" cy="643.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="824.42" cy="640.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="833.45" cy="639.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="844.74" cy="632.37" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="855.96" cy="638.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="866.89" cy="636.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="880.33" cy="635.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="888.48" cy="642.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="901.69" cy="638.53" r="2.47" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="906.22" cy="635.19" r="2.47" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="919.03" cy="630.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="928.10" cy="640.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="633.38" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y31. 728 → 845 → 447 → 393 → 675 → 597 → 793 → 901 → 268 → 167 → 203 → 103 → 156 → 710 → 816 → 728</title>
+<polyline points="22.00,677.44 35.05,680.46 44.42,675.34 56.63,680.98 67.71,673.36 76.08,678.35 87.30,670.76 97.71,677.04 110.25,675.19 119.66,677.81 130.96,683.24 141.51,677.82 153.36,677.81 163.64,680.89 175.65,674.31 182.00,677.44" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="677.44" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="35.05" cy="680.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="44.42" cy="675.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="56.63" cy="680.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="67.71" cy="673.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="76.08" cy="678.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="87.30" cy="670.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="97.71" cy="677.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="110.25" cy="675.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="119.66" cy="677.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="130.96" cy="683.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="141.51" cy="677.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="153.36" cy="677.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="163.64" cy="680.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="175.65" cy="674.31" r="2.38" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="677.44" r="3.0" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y32. 760 → 81 → 923 → 86 → 173 → 604 → 153 → 279 → 236 → 283 → 731 → 856 → 198 → 338 → 1 → 760</title>
+<polyline points="211.00,674.96 223.40,681.66 231.45,672.11 244.20,676.03 253.94,668.02 264.89,672.73 270.53,684.43 283.08,679.65 293.40,678.51 306.08,675.81 314.05,685.98 324.64,683.02 336.15,685.19 346.49,675.94 360.63,679.89 371.00,674.96" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="674.96" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="223.40" cy="681.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="231.45" cy="672.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="244.20" cy="676.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="253.94" cy="668.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="264.89" cy="672.73" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="270.53" cy="684.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="283.08" cy="679.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="293.40" cy="678.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="306.08" cy="675.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="314.05" cy="685.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="324.64" cy="683.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="336.15" cy="685.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="346.49" cy="675.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="360.63" cy="679.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="674.96" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y33. 760 → 81 → 923 → 86 → 576 → 143 → 153 → 279 → 236 → 283 → 731 → 856 → 198 → 338 → 1 → 760</title>
+<polyline points="400.00,672.05 412.40,678.75 420.45,669.19 433.20,673.12 437.71,684.81 450.55,682.88 459.53,681.52 472.08,676.74 482.40,675.59 495.08,672.90 503.05,683.07 513.64,680.11 525.15,682.28 535.49,673.03 549.63,676.98 560.00,672.05" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="672.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="412.40" cy="678.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="420.45" cy="669.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="433.20" cy="673.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="437.71" cy="684.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="450.55" cy="682.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="459.53" cy="681.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="472.08" cy="676.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="482.40" cy="675.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="495.08" cy="672.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="503.05" cy="683.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="513.64" cy="680.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="525.15" cy="682.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="535.49" cy="673.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="549.63" cy="676.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="672.05" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y34. 945 → 67 → 334 → 304 → 367 → 349 → 888 → 78 → 330 → 114 → 4 → 514 → 287 → 352 → 341 → 945</title>
+<polyline points="589.00,685.30 601.98,686.67 611.53,676.72 622.05,674.15 635.15,680.36 644.01,673.48 655.68,667.33 665.77,669.02 680.10,669.09 686.93,676.53 700.20,676.81 705.84,684.27 719.61,685.63 728.11,684.63 740.77,679.33 749.00,685.30" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="685.30" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="601.98" cy="686.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="611.53" cy="676.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="622.05" cy="674.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="635.15" cy="680.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="644.01" cy="673.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="655.68" cy="667.33" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="665.77" cy="669.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="680.10" cy="669.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="686.93" cy="676.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="700.20" cy="676.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="705.84" cy="684.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="719.61" cy="685.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="728.11" cy="684.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="740.77" cy="679.33" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="685.30" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path y35. 965 → 446 → 935 → 110 → 686 → 590 → 445 → 520 → 88 → 502 → 32 → 975 → 497 → 312 → 195 → 965</title>
+<polyline points="778.00,676.51 787.77,685.32 794.78,680.89 809.05,675.40 820.69,670.56 833.63,673.44 843.37,670.29 854.30,677.85 864.81,673.44 874.08,668.49 885.94,675.28 894.76,679.92 904.69,682.48 917.21,678.21 928.07,685.51 938.00,676.51" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="676.51" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="787.77" cy="685.32" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="794.78" cy="680.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="809.05" cy="675.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="820.69" cy="670.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="833.63" cy="673.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="843.37" cy="670.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="854.30" cy="677.85" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="864.81" cy="673.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="874.08" cy="668.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="885.94" cy="675.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="894.76" cy="679.92" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="904.69" cy="682.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="917.21" cy="678.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="928.07" cy="685.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="676.51" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<polyline points="8.00,704.00 952.00,704.00" fill="none" stroke="#a69b87" stroke-width="1.5"/>
+<text x="8.0" y="732.0" font-size="22" text-anchor="start" font-weight="700" fill="#20191b">15 paths along z</text>
+<text x="952.0" y="732.0" font-size="19" text-anchor="end" fill="#5d554d">Cell shift (0, 0, 1)</text>
+<g><title>Path z1. 37 → 489 → 344 → 414 → 890 → 94 → 565 → 587 → 678 → 161 → 331 → 752 → 503 → 712 → 909 → 37</title>
+<polyline points="22.00,755.99 33.42,763.81 44.23,756.39 54.74,763.17 65.30,754.49 74.41,763.72 85.42,765.52 96.78,758.83 107.52,758.41 116.90,767.93 128.91,761.77 139.34,761.86 149.96,762.68 160.30,754.07 171.07,762.09 182.00,755.99" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="755.99" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="33.42" cy="763.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="44.23" cy="756.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="54.74" cy="763.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="65.30" cy="754.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="74.41" cy="763.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="85.42" cy="765.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="96.78" cy="758.83" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="107.52" cy="758.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="116.90" cy="767.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="128.91" cy="761.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="139.34" cy="761.86" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="149.96" cy="762.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="160.30" cy="754.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="171.07" cy="762.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="755.99" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z2. 280 → 645 → 203 → 77 → 938 → 518 → 798 → 745 → 261 → 548 → 437 → 451 → 296 → 694 → 199 → 280</title>
+<polyline points="211.00,754.69 215.09,764.70 227.78,761.55 236.52,770.88 248.94,765.75 260.28,773.02 268.91,763.09 280.86,769.21 292.19,761.84 300.15,756.74 311.17,755.36 323.68,750.78 334.26,753.92 346.86,748.98 357.91,757.19 371.00,754.69" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="754.69" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="215.09" cy="764.70" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="227.78" cy="761.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="236.52" cy="770.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="248.94" cy="765.75" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="260.28" cy="773.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="268.91" cy="763.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="280.86" cy="769.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="292.19" cy="761.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="300.15" cy="756.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="311.17" cy="755.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="323.68" cy="750.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="334.26" cy="753.92" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="346.86" cy="748.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="357.91" cy="757.19" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="754.69" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z3. 280 → 932 → 167 → 211 → 948 → 397 → 798 → 745 → 261 → 548 → 437 → 451 → 296 → 694 → 199 → 280</title>
+<polyline points="400.00,756.59 407.65,758.18 418.74,763.78 428.23,753.09 439.14,760.03 453.63,758.10 457.91,764.99 469.86,771.11 481.19,763.74 489.15,758.65 500.17,757.26 512.68,752.68 523.26,755.82 535.86,750.89 546.91,759.09 560.00,756.59" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="756.59" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="407.65" cy="758.18" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="418.74" cy="763.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="428.23" cy="753.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="439.14" cy="760.03" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="453.63" cy="758.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="457.91" cy="764.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="469.86" cy="771.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="481.19" cy="763.74" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="489.15" cy="758.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="500.17" cy="757.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="512.68" cy="752.68" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="523.26" cy="755.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="535.86" cy="750.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="546.91" cy="759.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="756.59" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z4. 460 → 595 → 85 → 142 → 538 → 497 → 891 → 257 → 247 → 878 → 605 → 628 → 43 → 976 → 368 → 460</title>
+<polyline points="589.00,763.99 597.55,761.71 610.16,764.42 620.74,755.52 632.96,761.46 644.12,754.44 655.91,762.24 660.24,757.79 673.26,760.64 682.61,755.50 692.91,764.62 703.98,758.22 714.62,764.09 727.73,759.58 737.02,767.56 749.00,763.99" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="763.99" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="597.55" cy="761.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="610.16" cy="764.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="620.74" cy="755.52" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="632.96" cy="761.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="644.12" cy="754.44" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="655.91" cy="762.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="660.24" cy="757.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="673.26" cy="760.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="682.61" cy="755.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="692.91" cy="764.62" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="703.98" cy="758.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="714.62" cy="764.09" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="727.73" cy="759.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.02" cy="767.56" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="763.99" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z5. 487 → 285 → 345 → 601 → 648 → 407 → 805 → 411 → 825 → 841 → 908 → 609 → 385 → 65 → 324 → 487</title>
+<polyline points="778.00,769.30 790.00,766.16 799.08,759.22 812.29,763.35 823.79,761.21 834.41,757.37 842.10,746.07 853.53,747.97 866.62,746.57 877.69,752.38 885.35,761.24 897.90,764.24 906.85,768.04 916.44,775.93 928.92,775.91 938.00,769.30" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="769.30" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="790.00" cy="766.16" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="799.08" cy="759.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="812.29" cy="763.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="823.79" cy="761.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="834.41" cy="757.37" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="842.10" cy="746.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="853.53" cy="747.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="866.62" cy="746.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="877.69" cy="752.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="885.35" cy="761.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="897.90" cy="764.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="906.85" cy="768.04" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="916.44" cy="775.93" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="928.92" cy="775.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="769.30" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z6. 487 → 285 → 345 → 601 → 648 → 971 → 78 → 376 → 848 → 559 → 549 → 982 → 506 → 65 → 324 → 487</title>
+<polyline points="22.00,798.49 34.00,795.35 43.08,788.40 56.29,792.53 67.79,790.39 73.44,799.39 88.99,799.21 102.01,792.82 112.21,801.70 121.39,801.55 130.27,812.06 140.04,805.76 150.70,813.60 160.44,805.11 172.92,805.10 182.00,798.49" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="798.49" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="34.00" cy="795.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="43.08" cy="788.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="56.29" cy="792.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="67.79" cy="790.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="73.44" cy="799.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="88.99" cy="799.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="102.01" cy="792.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="112.21" cy="801.70" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="121.39" cy="801.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="130.27" cy="812.06" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="140.04" cy="805.76" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="150.70" cy="813.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="160.44" cy="805.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="172.92" cy="805.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="798.49" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z7. 487 → 285 → 345 → 601 → 648 → 971 → 78 → 376 → 848 → 559 → 908 → 609 → 385 → 65 → 324 → 487</title>
+<polyline points="211.00,802.73 223.00,799.59 232.08,792.65 245.29,796.77 256.79,794.64 262.44,803.63 277.99,803.45 291.01,797.07 301.21,805.94 310.39,805.79 318.35,794.67 330.90,797.66 339.85,801.47 349.44,809.35 361.92,809.34 371.00,802.73" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="802.73" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="223.00" cy="799.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="232.08" cy="792.65" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="245.29" cy="796.77" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="256.79" cy="794.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="262.44" cy="803.63" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="277.99" cy="803.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="291.01" cy="797.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="301.21" cy="805.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="310.39" cy="805.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="318.35" cy="794.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="330.90" cy="797.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="339.85" cy="801.47" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="349.44" cy="809.35" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="361.92" cy="809.34" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="802.73" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z8. 487 → 285 → 345 → 601 → 648 → 971 → 78 → 376 → 848 → 665 → 277 → 801 → 635 → 358 → 647 → 487</title>
+<polyline points="400.00,805.51 412.00,802.37 421.08,795.42 434.29,799.55 445.79,797.41 451.44,806.41 466.99,806.22 480.01,799.84 490.21,808.72 499.69,803.41 510.65,794.89 523.31,794.97 533.63,793.80 546.80,795.90 555.28,793.28 560.00,805.51" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="805.51" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="412.00" cy="802.37" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="421.08" cy="795.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="434.29" cy="799.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="445.79" cy="797.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="451.44" cy="806.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="466.99" cy="806.22" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="480.01" cy="799.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="490.21" cy="808.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="499.69" cy="803.41" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="510.65" cy="794.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="523.31" cy="794.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="533.63" cy="793.80" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="546.80" cy="795.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="555.28" cy="793.28" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="805.51" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z9. 647 → 26 → 579 → 345 → 601 → 648 → 971 → 78 → 376 → 848 → 665 → 277 → 801 → 635 → 358 → 647</title>
+<polyline points="589.00,798.59 598.08,788.12 610.17,787.98 614.80,800.72 628.01,804.85 639.51,802.72 645.16,811.71 660.70,811.53 673.72,805.14 683.92,814.02 693.41,808.72 704.37,800.20 717.03,800.27 727.35,799.10 740.52,801.21 749.00,798.59" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="798.59" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="598.08" cy="788.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="610.17" cy="787.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="614.80" cy="800.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="628.01" cy="804.85" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="639.51" cy="802.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="645.16" cy="811.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="660.70" cy="811.53" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="673.72" cy="805.14" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="683.92" cy="814.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="693.41" cy="808.72" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="704.37" cy="800.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="717.03" cy="800.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="727.35" cy="799.10" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="740.52" cy="801.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="798.59" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z10. 674 → 28 → 706 → 438 → 612 → 356 → 17 → 545 → 736 → 95 → 670 → 22 → 369 → 831 → 384 → 674</title>
+<polyline points="778.00,802.51 787.69,801.06 798.39,794.58 809.27,795.89 818.90,801.43 831.03,796.18 838.64,804.95 849.40,798.43 859.16,807.79 870.27,799.69 880.72,804.97 893.99,801.21 902.95,801.38 916.47,801.21 926.81,794.21 938.00,802.51" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="802.51" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="787.69" cy="801.06" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="798.39" cy="794.58" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="809.27" cy="795.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="818.90" cy="801.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="831.03" cy="796.18" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="838.64" cy="804.95" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="849.40" cy="798.43" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="859.16" cy="807.79" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="870.27" cy="799.69" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="880.72" cy="804.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="893.99" cy="801.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="902.95" cy="801.38" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="916.47" cy="801.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="926.81" cy="794.21" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="802.51" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z11. 738 → 434 → 522 → 169 → 842 → 96 → 625 → 109 → 846 → 610 → 113 → 659 → 294 → 162 → 787 → 738</title>
+<polyline points="22.00,844.63 34.80,846.66 43.56,853.27 56.35,849.25 68.33,849.81 74.60,837.82 83.91,833.49 96.80,837.50 105.94,828.97 117.49,833.15 127.51,829.91 140.23,828.73 147.40,839.25 160.79,843.78 170.12,850.98 182.00,844.63" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="22.00" cy="844.63" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="34.80" cy="846.66" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="43.56" cy="853.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="56.35" cy="849.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="68.33" cy="849.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="74.60" cy="837.82" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="83.91" cy="833.49" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="96.80" cy="837.50" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="105.94" cy="828.97" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="117.49" cy="833.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="127.51" cy="829.91" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="140.23" cy="828.73" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="147.40" cy="839.25" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="160.79" cy="843.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="170.12" cy="850.98" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="844.63" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z12. 738 → 434 → 671 → 578 → 945 → 96 → 625 → 109 → 846 → 610 → 113 → 659 → 294 → 162 → 787 → 738</title>
+<polyline points="211.00,845.77 223.80,847.81 230.86,835.30 241.03,837.71 253.09,830.94 263.60,838.96 272.91,834.64 285.80,838.64 294.94,830.11 306.49,834.29 316.51,831.05 329.23,829.88 336.40,840.40 349.79,844.92 359.12,852.12 371.00,845.77" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="211.00" cy="845.77" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="223.80" cy="847.81" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="230.86" cy="835.30" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="241.03" cy="837.71" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="253.09" cy="830.94" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="263.60" cy="838.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="272.91" cy="834.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="285.80" cy="838.64" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="294.94" cy="830.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="306.49" cy="834.29" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="316.51" cy="831.05" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="329.23" cy="829.88" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="336.40" cy="840.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="349.79" cy="844.92" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="359.12" cy="852.12" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="845.77" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z13. 764 → 876 → 613 → 716 → 300 → 157 → 10 → 319 → 404 → 133 → 89 → 354 → 309 → 237 → 997 → 764</title>
+<polyline points="400.00,845.18 410.98,839.11 423.17,844.90 431.81,839.78 442.87,847.14 452.69,845.36 464.77,843.54 477.62,847.61 482.67,842.17 496.35,842.40 502.25,834.39 515.27,838.01 527.73,836.51 535.18,837.48 548.22,836.55 560.00,845.18" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="400.00" cy="845.18" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="410.98" cy="839.11" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="423.17" cy="844.90" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="431.81" cy="839.78" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="442.87" cy="847.14" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="452.69" cy="845.36" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="464.77" cy="843.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="477.62" cy="847.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="482.67" cy="842.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="496.35" cy="842.40" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="502.25" cy="834.39" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="515.27" cy="838.01" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="527.73" cy="836.51" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="535.18" cy="837.48" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="548.22" cy="836.55" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="845.18" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z14. 764 → 876 → 613 → 716 → 300 → 157 → 10 → 319 → 404 → 133 → 89 → 354 → 309 → 292 → 997 → 764</title>
+<polyline points="589.00,847.24 599.98,841.17 612.17,846.96 620.81,841.84 631.87,849.20 641.69,847.42 653.77,845.60 666.62,849.67 671.67,844.23 685.35,844.46 691.25,836.45 704.27,840.07 716.73,838.57 729.35,832.33 737.22,838.61 749.00,847.24" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="589.00" cy="847.24" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="599.98" cy="841.17" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="612.17" cy="846.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="620.81" cy="841.84" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="631.87" cy="849.20" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="641.69" cy="847.42" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="653.77" cy="845.60" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="666.62" cy="849.67" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="671.67" cy="844.23" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="685.35" cy="844.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="691.25" cy="836.45" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="704.27" cy="840.07" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="716.73" cy="838.57" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="729.35" cy="832.33" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="737.22" cy="838.61" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="749.00" cy="847.24" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<g><title>Path z15. 859 → 396 → 896 → 225 → 893 → 921 → 905 → 59 → 355 → 420 → 619 → 132 → 34 → 152 → 29 → 859</title>
+<polyline points="778.00,838.06 786.25,846.02 799.67,844.59 808.02,851.54 818.50,844.00 829.68,841.99 841.96,838.27 849.45,841.24 863.95,841.15 874.14,836.27 885.57,835.96 894.93,830.46 906.09,833.96 916.08,831.26 925.30,838.89 938.00,838.06" fill="none" stroke="#20191b" stroke-width="1.75"/>
+<circle cx="778.00" cy="838.06" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+<circle cx="786.25" cy="846.02" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="799.67" cy="844.59" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="808.02" cy="851.54" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="818.50" cy="844.00" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="829.68" cy="841.99" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="841.96" cy="838.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="849.45" cy="841.24" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="863.95" cy="841.15" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="874.14" cy="836.27" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="885.57" cy="835.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="894.93" cy="830.46" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="906.09" cy="833.96" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="916.08" cy="831.26" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="925.30" cy="838.89" r="2.65" fill="#20191b" stroke="none" stroke-width="0"/>
+<circle cx="938.00" cy="838.06" r="3.45" fill="#ffffff" stroke="#78193e" stroke-width="2"/>
+</g>
+<polyline points="8.00,868.00 952.00,868.00" fill="none" stroke="#a69b87" stroke-width="1.5"/>
+<text x="8.0" y="900.0" font-size="21" text-anchor="start" fill="#20191b">One bit, (x + y + z) mod 2, distinguishes the ends of every path shown.</text>
+<text x="8.0" y="931.0" font-size="18" text-anchor="start" fill="#5d554d">Projected from data by Rosset, Drabold &amp; Deringer (2025)</text>
+<text x="952.0" y="931.0" font-size="18" text-anchor="end" fill="#5d554d">10.5281/zenodo.14203730  ·  CC BY 4.0</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["scikit-build-core>=0.11.3,<1", "pybind11>=2.13,<4"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "cellrings"
+version = "0.1.0"
+authors = [{name = "Nick Oak"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+description = "Count shortest-path rings in periodic networks and find safe finite repeats"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "NOTICE.md"]
+
+[project.urls]
+Repository = "https://github.com/btw-research/cellrings"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.scikit-build]
+cmake.version = ">=3.18"
+cmake.args = ["-DCELLRINGS_PYTHON=ON"]
+# CMake installs the two Python modules and extension explicitly.
+wheel.packages = []
+sdist.exclude = ["*"]
+sdist.include = [
+  "pyproject.toml",
+  "/CMakeLists.txt",
+  "LICENSE",
+  "NOTICE.md",
+  "include/cellrings.hpp",
+  "src/binding.cpp",
+  "src/cellrings/__init__.py",
+  "src/cellrings/supercell.py",
+  "tests/check.cpp",
+  "tests/uncertain.cpp",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
